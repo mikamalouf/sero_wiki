@@ -24,11 +24,8 @@ Background as to what sero-surveillence is, what it does, and steps to interpret
 
 ## Serology
 Antibodies, also known as immunoglobulins (Ig), are produced by the immune system in response to exposure to antigens in the form of infections or vaccinations. 
-One way to study and ultimately eliminate some diseases is through antibody analysis. There are multiple antibodies produced after this exposure, with IgG being the longest lasting isotype. It wanes but slower than other isotypes and often plateaus at detectable levels. IgG levels accumulate with re-exposure to the antigen, making it a useful tool for historical epidemiological surveillance by revealing past infections even after the pathogen is cleared.
-The COVID-19 pandemic amplified interest in analysing serological biomarkers[Arora et al., 2021](https://www.sciencedirect.com/science/article/pii/S1473309920306319?via%3Dihub), with a heightened focus on measuring the
-presence of various circulating pathogens [Bastard et al., 2022](https://www.nature.com/articles/s43856-022-00230-4), [Moss et al., 2018](https://www.ajtmh.org/view/journals/tpmd/85/2/article-p229.xml)[Haselbeck et al., 2022](https://www.mdpi.com/2076-0817/11/7/732). Since infections do not always manifest symptoms, many cases often go unreported through
-traditional surveillance methods [Menezes et al., 2025](https://www.sciencedirect.com/science/article/pii/S0966842X24003226?via%3Dihub). Serology enhances a study's power and precision by identifying individuals who were infected but exhibited mild symptoms or were asymptomatic [Wu et al., 2022](https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(22)00002-5/fulltext). Additionally, this
-approach is valuable as it provides a longer-term view of exposure than polymerase chain reaction (PCR) or rapid diagnostic tests (RDT) [Drakeley and Cook, 2009](https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0065308X09690059).
+One way to study and ultimately eliminate some diseases is through antibody analysis. There are multiple antibodies produced after this exposure, with IgG being the longest lasting isotype. It wanes but slower than other isotypes and often plateaus at detectable levels. IgG levels accumulate with re-exposure to the antigen, making it a useful tool for historical epidemiological surveillance by revealing past infections even after the pathogen is cleared. 
+The COVID-19 pandemic amplified interest in analysing serological biomarkers[Arora et al., 2021](https://www.sciencedirect.com/science/article/pii/S1473309920306319?via%3Dihub), with a heightened focus on measuring the presence of various circulating pathogens [Bastard et al., 2022](https://www.nature.com/articles/s43856-022-00230-4), [Moss et al., 2018](https://www.ajtmh.org/view/journals/tpmd/85/2/article-p229.xml)[Haselbeck et al., 2022](https://www.mdpi.com/2076-0817/11/7/732). Since infections do not always manifest symptoms, many cases often go unreported through traditional surveillance methods [Menezes et al., 2025](https://www.sciencedirect.com/science/article/pii/S0966842X24003226?via%3Dihub). Serology enhances a study's power and precision by identifying individuals who were infected but exhibited mild symptoms or were asymptomatic [Wu et al., 2022](https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(22)00002-5/fulltext). Additionally, this approach is valuable as it provides a longer-term view of exposure than polymerase chain reaction (PCR) or rapid diagnostic tests (RDT) [Drakeley and Cook, 2009](https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0065308X09690059).
 
 ### Types of antibodies and their utility
 - There are 5 different types of immunoglobulins in humans. IgM produces first but quickly wanes after the infection is cleared. IgG is the longest lasting isotype
@@ -100,3 +97,12 @@ Mapping of multiple pathogens in a single map.
 - NTD  
 - VPDs  
 - [Measuring changes in transmission of neglected tropical diseases, malaria, and enteric pathogens from quantitative antibody levels](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0005616)
+
+Elimination setting
+  Trachoma
+  [Characterizing trachoma elimination using serology](http://nature.com/articles/s41467-025-60581-z)
+  
+
+Cholera
+[Identifying Recent Cholera Infections Using a Multiplex Bead Serological Assay](https://journals.asm.org/doi/10.1128/mbio.01900-22)
+[Clinical surveillance systems obscure the true cholera infection burden in an endemic region](https://www.nature.com/articles/s41591-024-02810-4)
