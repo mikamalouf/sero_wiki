@@ -103,6 +103,6 @@ Elimination setting
   [Characterizing trachoma elimination using serology](http://nature.com/articles/s41467-025-60581-z)
   
 
-Cholera
-[Identifying Recent Cholera Infections Using a Multiplex Bead Serological Assay](https://journals.asm.org/doi/10.1128/mbio.01900-22)
-[Clinical surveillance systems obscure the true cholera infection burden in an endemic region](https://www.nature.com/articles/s41591-024-02810-4)
+***Cholera***   
+[Identifying Recent Cholera Infections Using a Multiplex Bead Serological Assay](https://journals.asm.org/doi/10.1128/mbio.01900-22)   
+[Clinical surveillance systems obscure the true cholera infection burden in an endemic region](https://www.nature.com/articles/s41591-024-02810-4)   
